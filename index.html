@@ -21,19 +21,42 @@
 			<label for="email">Email address</label>
 			<input id="email" name="email" type="email" autocomplete="email" required>
 
-			<label for="flavor">Flavor(s)</label>
-			<input id="flavor" name="flavor" type="text" required>
+			<label for="phone">Phone number</label>
+			<input id="phone" name="phone" type="tel" autocomplete="tel" maxlength="20">
+
+			<label for="flavor">Flavor</label>
+			<select id="flavor" name="flavor" required>
+				<option value="">Choose a flavor</option>
+				<option value="Chocolate">Chocolate</option>
+				<option value="Vanilla">Vanilla</option>
+				<option value="Red Velvet">Red Velvet</option>
+				<option value="Strawberry">Strawberry</option>
+				<option value="Assorted">Assorted</option>
+			</select>
 
 			<label for="quantity">Quantity</label>
-			<input id="quantity" name="quantity" type="number" min="1" value="1" required>
+			<input id="quantity" name="quantity" type="number" min="6" step="6" value="6" required>
 
 			<label for="pickupDate">Pickup date</label>
-			<input id="pickupDate" name="pickupDate" type="date">
+			<input id="pickupDate" name="pickupDate" type="date" required>
 
 			<label for="notes">Notes for your order (This is optional)</label>
 			<textarea id="notes" name="notes" rows="3"></textarea>
 
-			<button class="submit-order" type="submit">Email order</button>
+			<fieldset class="payment-options">
+				<legend>Payment preference</legend>
+				<label><input type="radio" name="payment" value="Cash at pickup" checked> Cash at pickup</label>
+				<label><input type="radio" name="payment" value="Zelle"> Zelle</label>
+				<label><input type="radio" name="payment" value="Venmo"> Venmo</label>
+			</fieldset>
+
+			<section class="order-summary" aria-live="polite" aria-label="Order total">
+				<p><strong>Estimated total:</strong> <span id="order-total">$15.00</span></p>
+				<small>$2.50 per cake pop; quantities ordered in sets of 6.</small>
+			</section>
+
+			<p id="form-status" class="form-status" role="status" aria-live="polite"></p>
+			<button class="submit-order" type="submit">Review &amp; email order</button>
 		</form>
 		<img class="product-image" src="cakepops.svg" alt="Illustration of pink and chocolate cake pops">
 		<img class="decoration" src="https://media.giphy.com/media/3o6Zt481isNVuQI1l6/giphy.gif" alt="Pink Day GIF">
