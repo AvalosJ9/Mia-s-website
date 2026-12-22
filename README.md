@@ -17,9 +17,10 @@ Each order is unique to the customers needs which makes personalization an impor
 ## Technologies:
 - HTML
 - JavaScript
+- CSS
 
 ## Project status:
-In development.
+In development. 
 
 ## Current Focus:
 The current focus is to create the foundation of the website and focus on order experience for custom cake pops. Customization includes:
