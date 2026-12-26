@@ -1,5 +1,5 @@
 const flower = document.querySelector('.flower');
-const flowers = ['🌸', '🌷', '🌼', '🌺', '🌻'];
+const flowers = ['ðŸŒ¸', 'ðŸŒ·', 'ðŸŒ¼', 'ðŸŒº', 'ðŸŒ»'];
 let currentFlower = 0;
 
 if (flower) {
@@ -146,5 +146,4 @@ if (window.location.pathname.endsWith('thank-you.html')) {
     document.querySelector('#confirmation-total').textContent = total || 'Not available';
     document.querySelector('#confirmation-payment').textContent = payment || 'Not selected';
 }
-
 
