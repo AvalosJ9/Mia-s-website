@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<meta name="theme-color" content="#f6a6c8">
+	<title>HCP | Order Page</title>
+	<link rel="stylesheet" href="main.css">
+	<script src="script.js" defer></script>
+	
+</head>
+<body>
+	<header class="site-header">
+		<a class="brand" href="index.html" aria-label="Pink Day home">
+			<span class="brand-mark" aria-hidden="true">🌸</span>
+			<span>Happy Chocolate Pops <small>Cake Pops</small></span>
+		</a>
+		<button class="flower" type="button" aria-label="Change flower">🌸</button>
+	</header>
+
+	<main class="shop-layout">
+		<section class="hero">
+			<p class="eyebrow">Handmade for your celebration</p>
+			<h1>Little treats,<br><em>big moments.</em></h1>
+			<p class="hero-copy">Beautifully dipped cake pops made fresh for birthdays, showers, parties, and just-because days.</p>
+			<div class="hero-image-wrap">
+				<img class="product-image" src="cakepops.svg" alt="Pink and chocolate cake pops">
+				<div class="price-badge"><span>from</span><strong>$15</strong><span>per 6</span></div>
+			</div>
+		</section>
+
+		<section class="order-panel" aria-labelledby="order-heading">
+			<div class="panel-heading">
+				<p class="step">Custom order</p>
+				<h2 id="order-heading">Build your order</h2>
+			</div>
+
+			<form id="order-form">
+				<div class="form-grid">
+					<div class="field field-full">
+						<label for="name">First and last name</label>
+						<input id="name" name="name" type="text" autocomplete="name" placeholder="Jane Smith" required>
+					</div>
+
+					<div class="field">
+						<label for="email">Email address</label>
+						<input id="email" name="email" type="email" autocomplete="email" placeholder="jane@example.com" required>
+					</div>
+
+					<div class="field">
+						<label for="phone">Phone number</label>
+						<input id="phone" name="phone" type="tel" autocomplete="tel" maxlength="20" placeholder="(555) 555-5555">
+					</div>
+
+					<div class="field">
+						<label for="flavor">Flavor</label>
+						<select id="flavor" name="flavor" required>
+							<option value="">Choose a flavor</option>
+							<option value="Chocolate">Chocolate</option>
+							<option value="Vanilla">Vanilla</option>
+							<option value="Red Velvet">Red Velvet</option>
+							<option value="Strawberry">Strawberry</option>
+							<option value="Assorted">Assorted</option>
+						</select>
+					</div>
+
+					<div class="field">
+						<label for="quantity">Quantity <span>(sets of 6)</span></label>
+						<input id="quantity" name="quantity" type="number" min="6" step="6" value="6" required>
+					</div>
+
+					<div class="field field-full">
+						<label for="pickupDate">Preferred pickup date</label>
+						<input id="pickupDate" name="pickupDate" type="date" required>
+					</div>
+
+					<div class="field field-full">
+						<label for="notes">Notes <span>(optional)</span></label>
+						<textarea id="notes" name="notes" rows="3" placeholder="Colors, decorations, dietary notes, or a special message"></textarea>
+					</div>
+				</div>
+
+				<fieldset class="payment-options">
+					<legend>Payment preference</legend>
+					<label><input type="radio" name="payment" value="Cash at pickup" checked> <span>Cash</span></label>
+					<label><input type="radio" name="payment" value="Zelle"> <span>Zelle</span></label>
+					<label><input type="radio" name="payment" value="Venmo"> <span>Venmo</span></label>
+				</fieldset>
+
+				<section class="order-summary" aria-live="polite" aria-label="Order total">
+					<div>
+						<span>Estimated total</span>
+						<strong id="order-total">$15.00</strong>
+					</div>
+					<small>$2.50 per cake pop</small>
+				</section>
+
+				<p id="form-status" class="form-status" role="status" aria-live="polite"></p>
+				<button class="submit-order" type="submit">Review &amp; email order <span aria-hidden="true">→</span></button>
+			</form>
+		</section>
+	</main>
+</body>
+</html>
